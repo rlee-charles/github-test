@@ -1,7 +1,3 @@
-/*
-To compile: javac HelloWorld.java
-To run: java HelloWorld
-*/
 // declares a class hello world
 public class HelloWorld {
         // "main" makes this class a java app that can be executed
